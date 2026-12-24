@@ -1,0 +1,10 @@
+{
+  "network": "stellar-testnet",
+  "tourist_account": "GBP2YH7YJNF4KRVTJXR3LNPXKC33HDI6E5PKT2TKJ3FNNZMRPKVIO7VB",
+  "concierge_account": "GBPWEJF56E5L7ZR2Y3M7CTWGSSWTXNILNXUDA3SWXP2HTMQM765CWNDQ",
+  "memo": "osaka-concierge-answer-1",
+  "amount_xlm": "0.10",
+  "tx_hash": "89edef5f9a7e79f8df1c0a5ec482596617d5ec187567bed3e627f4d713f3afea",
+  "ledger": 6424624,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/89edef5f9a7e79f8df1c0a5ec482596617d5ec187567bed3e627f4d713f3afea"
+}
